@@ -1,6 +1,6 @@
 Welcome to the QA wiki!
 
-US01 : Recherche de produit 🔍 (Statut : En cours de rédaction)
+[US01 : Recherche de produit 🔍](https://github.com/lajmiGit/QA/wiki/US01) 
 
 US02 : Ajout au Panier 🍎 (Statut : Prêt pour l'automatisation)
 
