@@ -36,12 +36,48 @@ Backstory : Maître du design pattern Page Object Model (POM) et des sélecteurs
 3. Workflow des Tâches (Tasks)
 Le processus est découpé en tâches séquentielles pour garantir la qualité du livrable final :
 
-<html><head></head><body>
-Ordre | Tâche | Agent Responsable | Description & Objectifs | Livrable (Output)
--- | -- | -- | -- | --
-1 | Analysis Task | QA Analyst | Analyse des User Stories et extraction des règles de gestion (RG) et critères d'acceptation (CA). | spec_analysis.json
-2 | Design Task | Test Designer | Transformation des spécifications techniques en scénarios de test au format Gherkin. | feature_file.feature
-3 | Scripting Task | SDET Engineer | Génération du code de test Playwright (TypeScript) en respectant le pattern Page Object Model. | test.spec.ts
-4 | Review Task | QA Supervisor | Vérification de la conformité du code généré par rapport aux scénarios Gherkin et exécution initiale. | execution_report.html
+<h3 align="left">🔄 Workflow de Production des Tests (Tasks)</h3>
 
-</body></html>
+<p>Le processus d'automatisation est orchestré de manière séquentielle. Chaque agent utilise les données produites par l'agent précédent pour garantir une traçabilité totale entre l'exigence métier et le script final.</p>
+
+<table width="100%">
+  <thead>
+    <tr style="background-color: #f6f8fa;">
+      <th align="center">Ordre</th>
+      <th align="left">Tâche</th>
+      <th align="left">Agent Responsable</th>
+      <th align="left">Description & Objectifs</th>
+      <th align="left">Livrable (Output)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>1</b></td>
+      <td><b>Analysis Task</b></td>
+      <td><code>QA Analyst</code></td>
+      <td>Analyse des User Stories et extraction des règles de gestion (RG) et critères d'acceptation (CA).</td>
+      <td><code>spec_analysis.json</code></td>
+    </tr>
+    <tr>
+      <td align="center"><b>2</b></td>
+      <td><b>Design Task</b></td>
+      <td><code>Test Designer</code></td>
+      <td>Transformation des spécifications techniques en scénarios de test au format Gherkin (Given/When/Then).</td>
+      <td><code>feature_file.feature</code></td>
+    </tr>
+    <tr>
+      <td align="center"><b>3</b></td>
+      <td><b>Scripting Task</b></td>
+      <td><code>SDET Engineer</code></td>
+      <td>Génération du code Playwright (TypeScript) en respectant le design pattern Page Object Model (POM).</td>
+      <td><code>test.spec.ts</code></td>
+    </tr>
+    <tr>
+      <td align="center"><b>4</b></td>
+      <td><b>Review Task</b></td>
+      <td><code>QA Supervisor</code></td>
+      <td>Revue de code, vérification de la robustesse des sélecteurs et analyse du rapport d'exécution.</td>
+      <td><code>qa_report.html</code></td>
+    </tr>
+  </tbody>
+</table>
